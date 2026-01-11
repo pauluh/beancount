@@ -1,0 +1,252 @@
+option "operating_currency" "EUR"
+
+2025-12-31 open Assets:RaiBa:IP:Giro EUR
+2025-12-31 open Equity:Opening-Balances EUR
+2025-12-31 open Liabilities:Raiba:P:CreditCard EUR
+2025-12-31 open Liabilities:Raiba:I:CreditCard EUR
+
+; Expense accounts
+2025-12-31 open Expenses:Lebensmittel EUR
+2025-12-31 open Expenses:AllgVersicherungen EUR
+2025-12-31 open Expenses:Fitness EUR
+2025-12-31 open Expenses:Gesundheit EUR
+2025-12-31 open Expenses:Transport EUR
+
+2025-12-31 open Expenses:Shopping:Online EUR
+2025-12-31 open Expenses:Shopping:Kleidung EUR
+2025-12-31 open Expenses:Abonnements:Cloud EUR
+
+2025-12-31 open Expenses:Telekom EUR
+2025-12-31 open Expenses:Restaurant EUR
+2025-12-31 open Expenses:BankGebuehren EUR
+2025-12-31 open Expenses:Sonstige EUR
+
+2025-12-31 open Expenses:HK30T6:Strom EUR
+2025-12-31 open Expenses:HK30T6:Gas EUR
+2025-12-31 open Expenses:HK30T6:Betriebskosten EUR
+2025-12-31 open Expenses:HK30T6:Reinigung EUR
+2025-12-31 open Expenses:HK30T6:Versicherungen EUR
+
+2025-12-31 open Expenses:HK30T1:Strom EUR
+2025-12-31 open Expenses:HK30T1:Gas EUR
+2025-12-31 open Expenses:HK30T1:Betriebskosten EUR
+2025-12-31 open Expenses:HK30T1:Reinigung EUR
+2025-12-31 open Expenses:HK30T1:Versicherungen EUR
+
+2025-12-31 open Expenses:Satori:Strom EUR
+2025-12-31 open Expenses:Satori:Gas EUR
+2025-12-31 open Expenses:Satori:Betriebskosten EUR
+2025-12-31 open Expenses:Satori:Reinigung EUR
+2025-12-31 open Expenses:Satori:Versicherungen EUR
+
+; Income accounts
+2025-12-31 open Income:Familienbeihilfe EUR
+2025-12-31 open Income:Sonstige EUR
+
+
+2025-12-31 * "Initialize account"
+  Equity:Opening-Balances                   -5056.98 EUR
+  Assets:RaiBa:IP:Giro                      5056.98 EUR
+
+
+
+2026-01-02 * "Netz Oberoesterreich GmbH               ATU61926866" "200100716946 Paul Uhl-Haedicke Strom Netto 13,50 USt 20 Proz. 2,70 TZB 12/2025 Am Hochkogl 37/6, ..."
+  Assets:RaiBa:IP:Giro   -16.20 EUR
+  Expenses:HK30T6:Strom
+
+2026-01-02 * "HH6/932231002 01.2026 Haushalt 17. Naechster Praemieneinzug am 01.02.2 026 in Hoehe von EUR 7,22"
+  Assets:RaiBa:IP:Giro  -7.22 EUR
+  Expenses:HK30T6:Versicherungen
+
+2026-01-02 * "SEPA-Lastschrift A564871675 A-4810 Gmunden Anton-von-Satori-Strase 20b 6"
+  Assets:RaiBa:IP:Giro  -9.91 EUR
+  Expenses:Satori:Versicherungen
+
+2026-01-02 * "SEPA-Lastschrift A564871676 A-4810 Gmunden Am Hochkogl 37 1"
+  Assets:RaiBa:IP:Giro  -15.38 EUR
+  Expenses:HK30T1:Versicherungen
+
+2026-01-02 * "Plasser Fitness GmbH" "MCC1038-177/22731 VON Mein Training 1 Jahr monatlich 01.01-31.01.2026 64,00"
+  Assets:RaiBa:IP:Giro  -64.00 EUR
+  Expenses:Fitness
+
+2026-01-02 * "Steller Immobilientreuhänder GmbH" "Dauerauftrag: 201151690000"
+  Assets:RaiBa:IP:Giro    -190.61 EUR
+  Expenses:Satori:Betriebskosten
+
+2026-01-05 * "PARKPLATZ OFFENSEE" "PARKPLATZ OFFENSEE EBENSEE 4802 Zahlungsreferenz: POS           2,00 AT  D4   31.12. 15:13 Karten..."
+  Assets:RaiBa:IP:Giro  -2.00 EUR
+  Expenses:Transport
+
+2026-01-05 * "GOOGLE STORE LONDON EC4A 3TW Zahlungsreferenz: ePAYMENT     34,95 GB  K3   02.01. 14:42 Kartenzah..."
+  Assets:RaiBa:IP:Giro      -34.95 EUR
+  Expenses:Shopping:Online
+
+2026-01-05 * "STOEGMUELLER MODE GMBH" "STOEGMUELLER MODE GMBH GMUNDEN 4810 Zahlungsreferenz: POS         209,96 AT  K4   02.01. 10:59 Ka..."
+  Assets:RaiBa:IP:Giro        -209.96 EUR
+  Expenses:Shopping:Kleidung
+
+2026-01-05 * "REFORMHAUS DRACK GMB" "REFORMHAUS DRACK GMB GMUNDEN 4810 Zahlungsreferenz: POS          64,09 AT  D4   02.01. 10:27 Kart..."
+  Assets:RaiBa:IP:Giro  -64.09 EUR
+  Expenses:Lebensmittel
+
+2026-01-05 * "HOFER DANKT" "Zahlungsreferenz: HOFER DANKT  2361  D4   03.01. 15:31 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -92.82 EUR
+  Expenses:Lebensmittel
+
+2026-01-05 * "SPAR" "Zahlungsreferenz: SPAR         2361  K3   03.01. 16:01 Kartenzahlung mit Kartenfolge-Nr.: 3"
+  Assets:RaiBa:IP:Giro   -11.52 EUR
+  Expenses:Lebensmittel
+
+2026-01-05 * "GOOGLE*GOOGLE ONE G.CO/HELPPAY# D02R296 Zahlungsreferenz: ePAYMENT     99,99 IE  K3   03.01. 08:3..."
+  Assets:RaiBa:IP:Giro        -99.99 EUR
+  Expenses:Abonnements:Cloud
+
+2026-01-05 * "AT533400000001060300 BIC Zahlungsempfänger: RZOOAT2LXXX Empfänger-Kennung: AT25ZZZ00000004142 Auftraggeberreferenz: 092362330018 Mandat: 92362330018, 01.01.2026" "FOLGE 01 26 Familienunfallversicherung"
+  Assets:RaiBa:IP:Giro     -32.09 EUR
+  Expenses:AllgVersicherungen
+
+2026-01-05 * "STERN&HAFFERL VERKEHRS" "STERN&HAFFERL VERKEHRS VORCHDORF 4655 Zahlungsreferenz: POS           1,70 AT  D4   04.01. 11:40 ..."
+  Assets:RaiBa:IP:Giro  -1.70 EUR
+  Expenses:Transport
+
+2026-01-05 * "LA SONETT" "LA SONETT GMUNDEN 4810 Zahlungsreferenz: POS           3,30 AT  D4   04.01. 10:51 Kartenzahlung m..."
+  Assets:RaiBa:IP:Giro  -3.30 EUR
+  Expenses:Restaurant
+
+2026-01-07 * "Mag. Dr. Ramona Uhl" "Auftraggeber: Mag. Dr. Ramona Uhl Zahlungsreferenz: wohnung IBAN Auftraggeber: AT7634000000028646..."
+  Assets:RaiBa:IP:Giro  50.00 EUR
+  Income:Sonstige
+
+2026-01-07 * "LA SONETT" "LA SONETT GMUNDEN 4810 Zahlungsreferenz: POS          17,00 AT  D4   05.01. 15:06 Kartenzahlung m..."
+  Assets:RaiBa:IP:Giro  -17.00 EUR
+  Expenses:Restaurant
+
+2026-01-07 * "STERN&HAFFERL VERKEHRS" "STERN&HAFFERL VERKEHRS VORCHDORF 4655 Zahlungsreferenz: POS           1,70 AT  D4   05.01. 15:52 ..."
+  Assets:RaiBa:IP:Giro  -1.70 EUR
+  Expenses:Transport
+
+2026-01-07 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047355838875/PAYPAL"
+  Assets:RaiBa:IP:Giro      -39.34 EUR
+  Expenses:Shopping:Online
+
+2026-01-07 * "NYX*DONBOARDSERVICEGMB" "NYX*DONBOARDSERVICEGMB WIEN 1100 Zahlungsreferenz: POS           4,10 AT  K3   06.01. 10:07 Karte..."
+  Assets:RaiBa:IP:Giro  -4.10 EUR
+  Expenses:Restaurant
+
+2026-01-07 * "A1 Telekom Austria Aktiengesellschaft" "------- A1 TELEKOM - YESSS. -------400001047419"
+  Assets:RaiBa:IP:Giro  -15.02 EUR
+  Expenses:Telekom
+
+2026-01-07 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047417776567/PAYPAL"
+  Assets:RaiBa:IP:Giro      -49.99 EUR
+  Expenses:Shopping:Online
+
+2026-01-07 * "UNIMARKT" "Zahlungsreferenz: UNIMARKT     2362  D4   07.01. 12:50 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -11.97 EUR
+  Expenses:Lebensmittel
+
+2026-01-07 * "Depot     69.801.900 WP Depotgebühr                          5,89- EUR Zahlungsreferenz: Abrechnu..."
+  Assets:RaiBa:IP:Giro    -7.07 EUR
+  Expenses:BankGebuehren
+
+2026-01-08 * "FA Österreich - Gmunden Vöcklabruck Verwendungszweck: Familienbeihilfe 01/26 Kinderabsetzbetrag 01/26 Info zu Betraegen: bka .gv.at IBAN Auftraggeber: AT960100000005524536 BIC Auftraggeber: BUNDATWWXXX Auftraggeberreferenz: BGA04220260102202096" "Familienbeihilfe 01/26 Kinderabsetzbetrag 01/26 Info zu Betraegen: bka .gv.at"
+  Assets:RaiBa:IP:Giro     455.00 EUR
+  Income:Familienbeihilfe
+
+2026-01-08 * "UNSERE WASSERKRAFT" "UNSERE WASSERKRAFT Summenbuchung faelliger Positionen Kun.Nr. 520362"
+  Assets:RaiBa:IP:Giro   -233.00 EUR
+  ! Expenses:HK30T1:Strom
+
+2026-01-08 * "Achleitner Biohof GmbH" "Rechnung VRG-B5212682"
+  Assets:RaiBa:IP:Giro   -26.55 EUR
+  Expenses:Lebensmittel
+
+2026-01-08 * "SCHUHSCHUH" "SCHUHSCHUH GMUNDEN 4810 Zahlungsreferenz: POS         146,89 AT  K4   07.01. 16:40 Kartenzahlung ..."
+  Assets:RaiBa:IP:Giro        -146.89 EUR
+  Expenses:Shopping:Kleidung
+
+2026-01-08 * "UNIMARKT" "Zahlungsreferenz: UNIMARKT     2362  K3   08.01. 13:11 Kartenzahlung mit Kartenfolge-Nr.: 3"
+  Assets:RaiBa:IP:Giro   -9.59 EUR
+  Expenses:Lebensmittel
+
+2026-01-08 * "Online Banking vom 08.01 um 17:03 Empfänger: FOTOSERVICE Zahlungsreferenz: 107892250159504 IBAN E..."
+  Assets:RaiBa:IP:Giro  -65.39 EUR
+  Expenses:Sonstige
+
+2026-01-09 * "oekostrom GmbH" "665589 Teilbetragsrechnung 12.2025, RechNr. 1089046/20/2025 Strom Am H ochkogl 37//6, 4810 Gmunde..."
+  Assets:RaiBa:IP:Giro   -26.00 EUR
+  Expenses:HK30T6:Strom
+
+2026-01-09 * "oekostrom GmbH" "874478 Teilbetragsrechnung 12.2025, RechNr. 1100254/20/2025 Strom Am H ochkogl 37//1, 4810 Gmunde..."
+  Assets:RaiBa:IP:Giro   -17.00 EUR
+  Expenses:HK30T6:Strom
+
+2026-01-09 * "oekostrom GmbH" "794651 Teilbetragsrechnung 12.2025, RechNr. 1100253/20/2025 Strom Anto n-von-Satori-Strasse 20//6..."
+  Assets:RaiBa:IP:Giro   -19.00 EUR
+  Expenses:Satori:Strom
+
+2026-01-09 * "WEG Am Hochkogl 33-35-37 Zahlungsreferenz: BETRIEBSKOSTEN0126 IBAN Zahlungsempfänger: AT213451000209521220 BIC Zahlungsempfänger: RZOOAT2L510 Empfänger-Kennung: AT42ZZZ00000010432 Auftraggeberreferenz: (TRef)7w2lr5rhicb1xzseodcwih7as Mandat: 60023010, 20.11.2010" "Zahlungsempfänger: WEG Am Hochkogl 33-35-37 Zahlungsreferenz: BETRIEBSKOSTEN0126 IBAN Zahlungsemp..."
+  Assets:RaiBa:IP:Giro            -226.00 EUR
+  Expenses:HK30T1:Betriebskosten
+
+2026-01-09 * "WEG Am Hochkogl 33-35-37 Zahlungsreferenz: BETRIEBSKOSTEN0126 IBAN Zahlungsempfänger: AT213451000209521220 BIC Zahlungsempfänger: RZOOAT2L510 Empfänger-Kennung: AT42ZZZ00000010432 Auftraggeberreferenz: (TRef)4zffzewf90l7umzfps62j6o77 Mandat: 60023060, 20.11.2010" "Zahlungsempfänger: WEG Am Hochkogl 33-35-37 Zahlungsreferenz: BETRIEBSKOSTEN0126 IBAN Zahlungsemp..."
+  Assets:RaiBa:IP:Giro            -228.00 EUR
+  Expenses:HK30T6:Betriebskosten
+
+2026-01-09 * "GOOGLE STORE LONDON EC4A 3TW Zahlungsreferenz: ePAYMENT     34,95 GB  K3   08.01. 16:37 Kartenzah..."
+  Assets:RaiBa:IP:Giro      -34.95 EUR
+  Expenses:Shopping:Online
+
+2026-01-09 * "SELECTA BETRIEBSVERPFL WIENER" "SELECTA BETRIEBSVERPFL WIENER NEUDOR 2355 Zahlungsreferenz: POS           2,40 AT  K4   08.01. 16..."
+  Assets:RaiBa:IP:Giro  -2.40 EUR
+  Expenses:Lebensmittel
+
+2026-01-09 * "SELECTA BETRIEBSVERPFL WIENER" "SELECTA BETRIEBSVERPFL WIENER NEUDOR 2355 Zahlungsreferenz: POS           2,40 AT  K4   08.01. 16..."
+  Assets:RaiBa:IP:Giro  -2.40 EUR
+  Expenses:Lebensmittel
+
+2026-01-09 * "FAB - VEREIN WELS 4600 Zahlungsreferenz: POS           5,30 AT  K4   08.01. 12:37 Kartenzahlung m..."
+  Assets:RaiBa:IP:Giro  -5.30 EUR
+  Expenses:Lebensmittel
+
+2026-01-09 balance Assets:RaiBa:IP:Giro 4078.63 EUR 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
