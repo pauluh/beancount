@@ -1,31 +1,56 @@
 option "operating_currency" "EUR"
 
 2025-12-31 open Assets:RaiBa:IP:Giro EUR
+2025-12-31 open Assets:Cash EUR
+2025-12-31 open Assets:RaiBa:IP:Sparen EUR
+
+
 2025-12-31 open Equity:Opening-Balances EUR
 2025-12-31 open Liabilities:Raiba:P:CreditCard EUR
 2025-12-31 open Liabilities:Raiba:I:CreditCard EUR
 
+; Income accounts
+2025-12-31 open Income:Familienbeihilfe EUR
+2025-12-31 open Income:Sonstige EUR
+2025-12-31 open Income:WillHaben EUR
+2025-12-31 open Income:Miete:HK30T1 EUR
+2025-12-31 open Income:Miete:Satori EUR
+2025-12-31 open Income:I:Gehalt EUR
+2025-12-31 open Income:I:Vorträge EUR
+2025-12-31 open Income:P:Gehalt EUR
+
+
+
 ; Expense accounts
+2025-12-31 open Expenses:Kinderbetreuung EUR
 2025-12-31 open Expenses:Lebensmittel EUR
-2025-12-31 open Expenses:AllgVersicherungen EUR
+2025-12-31 open Expenses:Versicherung:Unfall EUR
+2025-12-31 open Expenses:Versicherung:Reise EUR
+2025-12-31 open Expenses:Versicherung:Isabella EUR
 2025-12-31 open Expenses:Fitness EUR
 2025-12-31 open Expenses:Gesundheit EUR
 2025-12-31 open Expenses:Transport EUR
+2025-12-31 open Expenses:Urlaub EUR
 
-2025-12-31 open Expenses:Shopping:Online EUR
-2025-12-31 open Expenses:Shopping:Kleidung EUR
-2025-12-31 open Expenses:Abonnements:Cloud EUR
+2025-12-31 open Expenses:Beauty EUR
 
 2025-12-31 open Expenses:Telekom EUR
 2025-12-31 open Expenses:Restaurant EUR
 2025-12-31 open Expenses:BankGebuehren EUR
 2025-12-31 open Expenses:Sonstige EUR
 
+2025-12-31 open Expenses:Shopping:Online EUR
+2025-12-31 open Expenses:Shopping:Kleidung EUR
+2025-12-31 open Expenses:Abonnements:Cloud EUR
+
+
 2025-12-31 open Expenses:HK30T6:Strom EUR
 2025-12-31 open Expenses:HK30T6:Gas EUR
 2025-12-31 open Expenses:HK30T6:Betriebskosten EUR
 2025-12-31 open Expenses:HK30T6:Reinigung EUR
 2025-12-31 open Expenses:HK30T6:Versicherungen EUR
+2025-12-31 open Expenses:HK30T6:Einrichtung EUR
+
 
 2025-12-31 open Expenses:HK30T1:Strom EUR
 2025-12-31 open Expenses:HK30T1:Gas EUR
@@ -39,14 +64,14 @@ option "operating_currency" "EUR"
 2025-12-31 open Expenses:Satori:Reinigung EUR
 2025-12-31 open Expenses:Satori:Versicherungen EUR
 
-; Income accounts
-2025-12-31 open Income:Familienbeihilfe EUR
-2025-12-31 open Income:Sonstige EUR
 
+
+
+2026-01-01 balance Assets:Cash  0.00 EUR   
 
 2025-12-31 * "Initialize account"
-  Equity:Opening-Balances                   -5056.98 EUR
-  Assets:RaiBa:IP:Giro                      5056.98 EUR
+  Equity:Opening-Balances                   -(5056.98+561.05) EUR
+  Assets:RaiBa:IP:Giro                      EUR
 
 
 
@@ -104,7 +129,7 @@ option "operating_currency" "EUR"
 
 2026-01-05 * "AT533400000001060300 BIC Zahlungsempfänger: RZOOAT2LXXX Empfänger-Kennung: AT25ZZZ00000004142 Auftraggeberreferenz: 092362330018 Mandat: 92362330018, 01.01.2026" "FOLGE 01 26 Familienunfallversicherung"
   Assets:RaiBa:IP:Giro     -32.09 EUR
-  Expenses:AllgVersicherungen
+  Expenses:Versicherung:Unfall
 
 2026-01-05 * "STERN&HAFFERL VERKEHRS" "STERN&HAFFERL VERKEHRS VORCHDORF 4655 Zahlungsreferenz: POS           1,70 AT  D4   04.01. 11:40 ..."
   Assets:RaiBa:IP:Giro  -1.70 EUR
@@ -156,7 +181,7 @@ option "operating_currency" "EUR"
 
 2026-01-08 * "UNSERE WASSERKRAFT" "UNSERE WASSERKRAFT Summenbuchung faelliger Positionen Kun.Nr. 520362"
   Assets:RaiBa:IP:Giro   -233.00 EUR
-  ! Expenses:HK30T1:Strom
+  ! Expenses:HK30T1:Gas
 
 2026-01-08 * "Achleitner Biohof GmbH" "Rechnung VRG-B5212682"
   Assets:RaiBa:IP:Giro   -26.55 EUR
@@ -210,43 +235,165 @@ option "operating_currency" "EUR"
   Assets:RaiBa:IP:Giro  -5.30 EUR
   Expenses:Lebensmittel
 
-2026-01-09 balance Assets:RaiBa:IP:Giro 4078.63 EUR 
+2026-01-10 balance Assets:RaiBa:IP:Giro 4078.63 EUR 
 
 
+2026-01-12 * "Mag. Dr. Ramona Uhl" "Auftraggeber: Mag. Dr. Ramona Uhl Zahlungsreferenz: öle IBAN Auftraggeber: AT763400000002864668 B..."
+  Assets:RaiBa:IP:Giro  40.00 EUR
+  Income:Sonstige
 
 
+2026-01-12 * "REFORMHAUS DRACK GMB" "REFORMHAUS DRACK GMB GMUNDEN 4810 Zahlungsreferenz: POS          15,19 AT  K4   09.01. 08:53 Kart..."
+  Assets:RaiBa:IP:Giro   -15.19 EUR
+  Expenses:Lebensmittel
 
 
+2026-01-12 * "Willhaben"
+  Assets:RaiBa:IP:Giro   10.00 EUR
+  Income:WillHaben
 
 
+2026-01-12 * "HOFER DANKT" "Zahlungsreferenz: HOFER DANKT  2362  K3   10.01. 16:05 Kartenzahlung mit Kartenfolge-Nr.: 3"
+  Assets:RaiBa:IP:Giro   -160.35 EUR
+  Expenses:Lebensmittel
 
 
+2026-01-12 * "XA4QLQUOSP0PK5KOSWSVRRBFXB, Remitly, 256837f0c7ac8a4f1d1f179365be7039, payjjmacsqbmbrylkcg4o5m3to2ki"
+  Assets:RaiBa:IP:Giro   -3127.99 EUR
+  Expenses:Urlaub
 
 
+2026-01-12 * "Mag. Dr. Isabella Uhl-Hädicke" "Auftraggeber: Mag. Dr. Isabella Uhl-Hädicke Zahlungsreferenz: Online Sparen Auszahlung IBAN Auftr..."
+  Assets:RaiBa:IP:Giro   3000.00 EUR
+  Assets:RaiBa:IP:Sparen
 
 
+2026-01-12 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047484724879/PAYPAL"
+  Assets:RaiBa:IP:Giro      -649.00 EUR
+  Expenses:Versicherung:Reise
 
 
+2026-01-12 * "Online Banking vom 12.01 um 09:11 Empfänger: LENA SOPHIE EDER Zahlungsreferenz: RE-2601-115 IBAN ..."
+  Assets:RaiBa:IP:Giro   -69.00 EUR
+  Expenses:Sonstige
 
 
+2026-01-12 * "willhaben PayLivery"
+  Assets:RaiBa:IP:Giro   15.00 EUR
+  Income:WillHaben
 
 
+2026-01-13 * "Auftraggeber: Fanni Borzan IBAN Auftraggeber: AT504480011032110000 BIC Auftraggeber: VBOEATWWOOE"
+  Assets:RaiBa:IP:Giro   1300.00 EUR
+  Income:Miete:HK30T1
 
 
+2026-01-13 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047504000665/PAYPAL"
+  Assets:RaiBa:IP:Giro      -3081.39 EUR
+  Expenses:HK30T6:Einrichtung
 
 
+2026-01-13 * "NYX*KUARIO" "NYX*KUARIO GMUNDEN 4810 Zahlungsreferenz: POS           0,70 AT  D4   12.01. 16:05 Kartenzahlung ..."
+  Assets:RaiBa:IP:Giro   -0.70 EUR
+  Expenses:Sonstige
 
 
+2026-01-13 * "willhaben PayLivery"
+  Assets:RaiBa:IP:Giro   30.00 EUR
+  Income:WillHaben
 
 
+2026-01-14 * "Lohn/Gehalt 80008703/202601"
+  Assets:RaiBa:IP:Giro   3469.32 EUR
+  Income:I:Gehalt
 
 
+2026-01-14 * "ORF-Beitrags Service GmbH (FN 174754t)" "BeitragsNr: 1000453375 (01/26-02/26).- Infos: OBS.at -für: 4810, Am Ho chkogl 37/6"
+  Assets:RaiBa:IP:Giro   -30.60 EUR
+  Expenses:Sonstige
 
 
+2026-01-14 * "Achleitner Biohof GmbH" "Rechnung VRG-B5221252"
+  Assets:RaiBa:IP:Giro   -29.37 EUR
+  Expenses:Lebensmittel
 
 
+2026-01-14 * "RESCH & FRISCH-EINZELH ATTNANG 4800 Zahlungsreferenz: POS           3,40 AT  D4   13.01. 08:57 Ka..."
+  Assets:RaiBa:IP:Giro   -3.40 EUR
+  Expenses:Lebensmittel
 
 
+2026-01-14 * "UNIMARKT" "Zahlungsreferenz: UNIMARKT     2362  D4   14.01. 14:37 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -0.84 EUR
+  Expenses:Lebensmittel
 
 
+2026-01-15 * "03353678/202512"
+  Assets:RaiBa:IP:Giro   66.70 EUR
+  Income:I:Vorträge
 
+
+2026-01-15 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047591254017/PAYPAL"
+  Assets:RaiBa:IP:Giro      -255.00 EUR
+  Expenses:Shopping:Online
+
+
+2026-01-15 * "BLUMEN NUSSBAUMER GM" "BLUMEN NUSSBAUMER GM PINSDORF 4812 Zahlungsreferenz: POS          24,80 AT  K4   14.01. 16:42 Kar..."
+  Assets:RaiBa:IP:Giro   -24.80 EUR
+  Expenses:Sonstige
+
+
+2026-01-15 * "Zahlungsreferenz: POST 4810    2362  D4   15.01. 09:17 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -8.93 EUR
+  Expenses:Sonstige
+
+
+2026-01-15 * "UNIMARKT" "Zahlungsreferenz: UNIMARKT     2362  D4   15.01. 13:00 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -12.02 EUR
+  Expenses:Lebensmittel
+
+
+2026-01-15 * "SALZKG APOTHEKE" "SALZKG APOTHEKE GMUNDEN 4810 Zahlungsreferenz: POS           6,90 AT  K4   15.01. 10:09 Kartenzah..."
+  Assets:RaiBa:IP:Giro   -6.90 EUR
+  Expenses:Gesundheit
+
+
+2026-01-15 * "willhaben PayLivery"
+  Assets:RaiBa:IP:Giro   15.00 EUR
+  Income:WillHaben
+
+2026-01-16 * "Am Hochkogl 30 4810 Gmunden" "Versicherung Swift"
+  Assets:RaiBa:IP:Giro   -54.00 EUR
+  Expenses:Transport
+
+
+2026-01-16 * "Stadtgemeinde Gmunden" "Re.Nr. 0 25178 39, Kd.Nr. 3201, Kinderbetreuung 12/2025"
+  Assets:RaiBa:IP:Giro   -291.70 EUR
+  Expenses:Kinderbetreuung
+
+
+2026-01-16 * "Versicherungsanstalt offentlich Bediensteter, Eisenbahnen und Be" "Beh.beitrag,Re.804007183482"
+  Assets:RaiBa:IP:Giro   -28.05 EUR
+  Expenses:Versicherung:Isabella
+
+
+2026-01-16 * "PayPal Europe S.a.r.l. et Cie S.C.A" "1047622597822/PAYPAL"
+  Assets:RaiBa:IP:Giro      -83.61 EUR
+  Expenses:Beauty
+
+
+2026-01-16 * "UNIMARKT" "Zahlungsreferenz: UNIMARKT     2362  K4   16.01. 12:11 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -10.37 EUR
+  Expenses:Lebensmittel
+
+
+2026-01-16 * "Online Banking vom 16.01 um 14:06 Empfänger: Uhl-Hädicke Anton Zahlungsreferenz: Sparschwein IBAN..."
+  Assets:RaiBa:IP:Giro   -30.00 EUR
+  Expenses:Lebensmittel
+
+
+2026-01-16 * "Zahlungsreferenz: SB-BEHEBUNG 00043213 K4   16.01. 15:00 Kartenzahlung mit Kartenfolge-Nr.: 4"
+  Assets:RaiBa:IP:Giro   -100.00 EUR
+  Assets:Cash
+
+2026-01-17 balance Assets:RaiBa:IP:Giro  3951.44 EUR

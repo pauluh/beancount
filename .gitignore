@@ -1,0 +1,24 @@
+# Downloaded CSV files
+downloads/
+
+# Review files (intermediate import files)
+review/
+
+# Backup files
+*.backup
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Test files
+test_*.py
+balance.py
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
